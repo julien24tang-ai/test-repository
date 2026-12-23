@@ -1,0 +1,14 @@
+git init - will start tracking the project
+git status - see what changed
+git add - add changes to the staging area
+git commit - saves like a checkpoint with a message (-m)
+git branch - new branch
+git checkout - go to a different branch
+git merge - merge branches
+git push - push changes to main
+git pull - pull changes from ur teammates
+
+for mavSDK we need to do this in the terminal:
+    pip3 install mavsdk
+
+hi!!!
